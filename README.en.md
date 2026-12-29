@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 281｜Living Pictograph
+# XXD Panel 281｜Flat Little Objects · Minimal Personification · Cotton Tee
 
 **Turns the subject of your photo into one small flat, dark, deadpan pictograph with a hint of life.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Scenes are shrunk to tiny stamps in the centre of a white page. Some are dotted with tiny eyes and stare at you without expression.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="A serious message, a blank face"><br><strong>A serious message, a blank face</strong><br>In the tent image, a tan triangular tent sits small in the centre, with “في مكان أبسط” (in a simpler place) underneath. On the tent fabric at left, though, there are little black eyes and a straight mouth. The words sound earnest, but the tent's blank, goofy face says the opposite.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="Little smiles in the vineyard rows"><br><strong>Little smiles in the vineyard rows</strong><br>In the vineyard image, deep green rows meet the tree line and curve into a fan-shaped slope. At the ends of the front rows, little white eyes and smiling mouths grin in a line. The slope and pointed trees still make it clear this is a hillside, while the fields feel light and playful.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How do you give a small shape a sense of life without turning it into a cartoon? Use only tiny round eyes and a straight mouth; leave out the eyebrows. Put “90 per cent order, 10 per cent oddness” and “blank expression” in the prompt. The shape sits between a symbol and a living thing.
+
+Copy this line:
+
+> Flat, low-fidelity vector; shrink the subject into a small rounded symbol and place it in warm white negative space; keep it 90 per cent orderly and 10 per cent off-kilter; give it only tiny round eyes and a flat mouth for a blank expression.
+
+**When to use it:** Small objects with clean outlines or whole landscapes: little boats, tents, toast, rows of fields.
+
+**Formerly:** Living Pictograph<br>**Keywords:** Neo-naive pictograph · Subtle personification · Offset underlay · Extreme whitespace · Flat symbol
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 281 prompt.
 
-- **What it looks like:** Your photo stays; the subject is pressed into a flat, dark shape of irregular rounded geometry with only a few key features: ninety per cent orderly, ten per cent odd, with a slight tilt, a proportion just off and edges not quite even. A single tiny eye or the faintest expression may switch it on, but it stays deadpan, never cute. Beneath it sits a faint offset underlay in pale grey-blue, grey-violet or a similar cool tone, like a misregistered print plate rather than a shadow. Warm white ground, near-monochrome, no lighting, gradients or highlights; the mark can sit centred, off-centre, at an edge or slightly cropped in wide whitespace, with a few small words or numbers.
-- **Keywords:** Neo-naive pictograph · Subtle personification · Offset underlay · Extreme whitespace · Flat symbol
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 281｜Living Pictograph: keeps the photo and reduces its subject to one small neo-naive pictograph — a flat, dark shape of irregular rounded geometry with only a few key features, ninety per cent order and ten per cent oddness (a slight tilt, a proportion off, an uneven edge), sometimes lit by one tiny eye or a deadpan hint of expression — over a faint offset underlay in pale grey-blue, grey-violet or another soft cool tone, on warm white in a near-monochrome palette, flat 2D with no lighting, gradients or highlights, placed centred, off-centre, at the edge or slightly cropped in extreme whitespace, with a few small editorial words or numbers. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-281 or asks for a deadpan pictograph, anthropomorphic glyph or lo-fi flat symbol from a photo.",
+  "skill_description": "XXD Panel 281｜Flat Little Objects · Minimal Personification · Cotton Tee: keeps the photo and reduces its subject to one small neo-naive pictograph — a flat, dark shape of irregular rounded geometry with only a few key features, ninety per cent order and ten per cent oddness (a slight tilt, a proportion off, an uneven edge), sometimes lit by one tiny eye or a deadpan hint of expression — over a faint offset underlay in pale grey-blue, grey-violet or another soft cool tone, on warm white in a near-monochrome palette, flat 2D with no lighting, gradients or highlights, placed centred, off-centre, at the edge or slightly cropped in extreme whitespace, with a few small editorial words or numbers. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-281 or asks for a deadpan pictograph, anthropomorphic glyph or lo-fi flat symbol from a photo. Formerly Living Pictograph.",
   "short_description": "扁平小物件·极简拟人化·纯棉文化衫：把照片主体收成一个扁平深色、带一点点生命感的冷幽默象形符号",
   "zh-CN": {
     "name": "扁平小物件·极简拟人化·纯棉文化衫",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Living Pictograph",
+    "name": "Flat Little Objects · Minimal Personification · Cotton Tee",
+    "old_name": "Living Pictograph",
+    "open": "Scenes are shrunk to tiny stamps in the centre of a white page. Some are dotted with tiny eyes and stare at you without expression.",
+    "points": [
+      {
+        "title": "A serious message, a blank face",
+        "text": "In the tent image, a tan triangular tent sits small in the centre, with “في مكان أبسط” (in a simpler place) underneath. On the tent fabric at left, though, there are little black eyes and a straight mouth. The words sound earnest, but the tent's blank, goofy face says the opposite.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "Little smiles in the vineyard rows",
+        "text": "In the vineyard image, deep green rows meet the tree line and curve into a fan-shaped slope. At the ends of the front rows, little white eyes and smiling mouths grin in a line. The slope and pointed trees still make it clear this is a hillside, while the fields feel light and playful.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "How do you give a small shape a sense of life without turning it into a cartoon? Use only tiny round eyes and a straight mouth; leave out the eyebrows. Put “90 per cent order, 10 per cent oddness” and “blank expression” in the prompt. The shape sits between a symbol and a living thing.",
+    "trick_prompt": "Flat, low-fidelity vector; shrink the subject into a small rounded symbol and place it in warm white negative space; keep it 90 per cent orderly and 10 per cent off-kilter; give it only tiny round eyes and a flat mouth for a blank expression.",
+    "when": "Small objects with clean outlines or whole landscapes: little boats, tents, toast, rows of fields.",
     "tagline": "Turns the subject of your photo into one small flat, dark, deadpan pictograph with a hint of life.",
     "look": "Your photo stays; the subject is pressed into a flat, dark shape of irregular rounded geometry with only a few key features: ninety per cent orderly, ten per cent odd, with a slight tilt, a proportion just off and edges not quite even. A single tiny eye or the faintest expression may switch it on, but it stays deadpan, never cute. Beneath it sits a faint offset underlay in pale grey-blue, grey-violet or a similar cool tone, like a misregistered print plate rather than a shadow. Warm white ground, near-monochrome, no lighting, gradients or highlights; the mark can sit centred, off-centre, at an edge or slightly cropped in wide whitespace, with a few small words or numbers.",
     "traits": ["Neo-naive pictograph", "Subtle personification", "Offset underlay", "Extreme whitespace", "Flat symbol"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "生きている象形",
-    "tagline": "写真の主役を、平らで暗い色の、無表情なのに少し生き物めいた小さな象形にします。",
+    "name": "平たい小物・ミニマルな擬人化・コットンTシャツ",
+    "old_name": "生きている象形",
+    "open": "景色が小さなスタンプみたいに縮まり、白い紙の真ん中に押されています。小さな目を描いたものもあって、無表情のままこちらを見ています。",
+    "points": [
+      {
+        "title": "まじめな言葉にとぼけた顔",
+        "text": "黄褐色の三角テントが中央に小さく描かれ、その下にアラビア語で「よりシンプルな場所で」と書かれています。左側のテント生地には、黒い目と平たい口が描かれています。言葉はまじめなのに、テントはとぼけた顔で、ちょうど反対のことを言っているようです。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "畝に小さな笑顔",
+        "text": "ぶどう畑の絵では、濃い緑の畝が樹冠に寄り添い、扇形の斜面を描いています。手前の畝の先には白い小さな目と笑う口があり、列になってにっこりしています。斜面の形ととがった木のおかげで丘だとわかりますが、畑はぐっと軽やかでユーモラスに見えます。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "小さな図形に生き物らしさを出しつつ、漫画っぽくしないには？丸い目とまっすぐな口だけを描き、眉は描きません。プロンプトには「秩序9割、異常1割」と「無表情」を入れます。図形は記号と生き物の中間のように見えます。",
+    "trick_prompt": "平たいローファイなベクター表現。主役を角の丸い小さな記号に縮め、暖かみのある白い余白に置く。秩序9割と、わずかなゆがみ1割を保つ。小さな丸い目と平たい口だけを描き入れ、無表情に擬人化する。",
+    "when": "輪郭がすっきりした小物や、ひとかたまりの風景。小舟、テント、トースト、並んだ畑など。",
+    "tagline": "写真の主役を、平たく暗い色で、無表情なのに少し生き物らしさのある小さな象形にします。",
     "look": "元の写真は残し、主役を不規則な角丸の幾何学でできた平らな暗色の形に押し込め、決め手の特徴だけをわずかに残します。九割は整然、一割は異常で、少し傾き、比率がわずかにずれ、縁も完全には揃いません。小さな目をひと粒、あるいはかすかな表情を灯して命のスイッチを入れることもありますが、無表情のままで、かわいさは売りません。形の下には淡いグレーブルーやグレーバイオレットなどの寒色の版がずれて重なり、影ではなく版ずれのように見えます。温かな白地にほぼ単色で、光と影、グラデーション、ハイライトはなく、記号は中央、端寄せ、縁沿い、少し切れた位置などに置かれ、広い余白と小さな文字や番号が添えられます。",
-    "traits": ["ネオ素朴の象形", "控えめな擬人化", "版ずれの下地", "大胆な余白", "フラットな記号"],
+    "traits": ["新しい素朴さのある象形", "さりげない擬人化", "版ズレした下地", "極端な余白", "平たいシンボル"],
     "good": [
       "ひとつの形にまとめやすい単純な輪郭：ペンギン、郵便ポスト、丸い木、後ろ姿",
       "とぼけたユーモアのある物や動物：ぼんやり座る鳩、傾いた道路標識、ぽつんとある椅子",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "살아 있는 상형",
-    "tagline": "사진 속 주인공을 납작하고 어두운, 무표정하지만 조금 살아 있는 작은 상형으로 바꿉니다.",
+    "name": "납작한 작은 소품 · 미니멀 의인화 · 순면 티셔츠",
+    "old_name": "살아 있는 상형",
+    "open": "풍경이 작은 도장처럼 작아져 흰 종이 한가운데 찍혀 있어요. 어떤 그림은 작은 눈까지 콕 찍혀 있어, 무표정한 얼굴로 바라봐요.",
+    "points": [
+      {
+        "title": "진지한 말과 멍한 얼굴",
+        "text": "황갈색 삼각형 텐트가 한가운데 작게 놓여 있고, 아래에는 아랍어로 'في مكان أبسط'라고 적혀 있어요. 왼쪽 텐트 천에는 검은 두 눈과 일자 입이 콕 찍혀 있어요. 문구는 진지한데 텐트는 멍한 얼굴이라 서로 딴판이에요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "밭고랑에 난 작은 웃는 얼굴",
+        "text": "포도밭 그림은 짙은 초록 밭고랑이 나무들이 우거진 곳 앞에서 부채꼴로 언덕을 이뤄요. 앞줄 밭고랑 끝에는 작은 흰 눈과 웃는 입이 그려져 줄줄이 웃는 얼굴이 돼요. 언덕의 경사와 뾰족한 나무 덕에 산비탈인 걸 알아볼 수 있고, 농경지가 가볍고 익살스러워 보여요.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "작은 도형에 생기를 주면서 만화처럼 보이지 않게 하려면 어떻게 할까요? 동그란 눈과 일자 입만 찍고 눈썹은 그리지 않아요. 프롬프트에 '질서 90%와 작은 어긋남 10%'와 '무표정'을 넣어요. 그러면 도형이 기호와 생명체의 중간쯤으로 보여요.",
+    "trick_prompt": "납작하고 투박한 로파이 벡터 그림, 주인공을 둥근 모서리의 작은 기호로 줄여 따뜻한 미색 여백 중앙에 배치, 질서 90%와 작은 어긋남 10% 유지, 작은 동그란 눈과 일자 입만 찍어 무표정하게 의인화하기",
+    "when": "윤곽이 또렷한 작은 물건이나 넓게 펼쳐진 풍경: 작은 배, 텐트, 토스트, 줄지어 선 밭.",
+    "tagline": "사진 속 주인공을 납작하고 짙은 색의 작은 상형 기호 하나로 줄여요. 무표정하지만 어딘가 생기가 느껴져요.",
     "look": "원본 사진은 남기고, 주인공을 불규칙한 둥근 모서리 기하로 된 납작하고 어두운 형태로 눌러 핵심 특징만 조금 남깁니다. 아흔 퍼센트는 질서, 열 퍼센트는 이상함이라 살짝 기울고 비례가 조금 어긋나며 가장자리도 완전히 고르지 않습니다. 아주 작은 눈 하나나 희미한 표정으로 생명 스위치를 켜기도 하지만 끝까지 무표정하고 귀여운 척하지 않습니다. 형태 아래에는 옅은 회청색이나 회보라 같은 차가운 색 판이 어긋나게 깔려, 그림자가 아니라 인쇄 판 어긋남처럼 보입니다. 따뜻한 흰 바탕에 거의 단색이며 빛과 그림자, 그라데이션, 하이라이트가 없고, 심벌은 가운데, 한쪽, 가장자리, 살짝 잘린 자리 등에 놓여 넓은 여백과 작은 글자나 번호가 함께합니다.",
-    "traits": ["네오 나이브 상형", "절제된 의인화", "어긋난 밑판", "극단적 여백", "평면 심벌"],
+    "traits": ["네오 나이브 상형 기호", "은근한 의인화", "어긋난 평면 채색", "극단적인 여백", "납작한 기호"],
     "good": [
       "한 덩어리로 줄이기 쉬운 단순한 윤곽: 펭귄, 우체통, 둥근 나무, 뒷모습",
       "건조한 유머가 있는 물건이나 동물: 멍하니 앉은 비둘기, 기울어진 도로 표지판, 덩그러니 놓인 의자",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "الرسم التصويري الحي",
-    "tagline": "يحوّل العنصر الرئيسي في صورتك إلى رمز تصويري صغير مسطح داكن، جامد الملامح لكن فيه لمحة حياة.",
+    "name": "أشياء صغيرة مسطحة · أنسنة شديدة الاختزال · تيشيرت قطني خالص",
+    "old_name": "الرسم التصويري الحي",
+    "open": "تبدو المناظر كأنها أختام صغيرة، صُغّرت ووُضعت في وسط الورق الأبيض. وبعضها أُضيفت إليها عينان صغيرتان، تحدّقان إليك بوجه جامد.",
+    "points": [
+      {
+        "title": "كلام جاد ووجه جامد",
+        "text": "في صورة الخيمة، تظهر خيمة مثلثة بلون بني مصفر، صغيرة في الوسط، وتحتها عبارة «في مكان أبسط». وعلى قماش الخيمة من اليسار عينان سوداوان وفم مستقيم. العبارة جادة، لكن الخيمة بوجهها الجامد تقول العكس تماماً.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "ابتسامات صغيرة في صفوف الكروم",
+        "text": "في صورة الكروم، تلامس صفوف الكروم الخضراء الداكنة تيجان الأشجار، وترسم انحناءة على هيئة مروحة. في أسفل الصفوف الأمامية عيون بيضاء صغيرة وأفواه مبتسمة، فتبدو الصفوف كلها وكأنها تبتسم. وما زال بالإمكان تمييز سفح التل من انحنائه والأشجار المدببة، لكن الحقول تبدو أخفّ وأكثر مرحاً.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "كيف تكتسب الأشكال الصغيرة إحساساً بالحياة من دون أن تصبح كرتونية؟ أضف عينين دائريتين وفماً مستقيماً فقط، واترك الحاجبين. اكتب في الموجّه «90٪ نظام و10٪ غرابة» و«وجه جامد». هكذا يبقى الشكل بين الرمز والكائن الحي.",
+    "trick_prompt": "رسم متجهي مسطح بسيط غير متقن التفاصيل، اختزل العنصر الرئيسي إلى رمز صغير مستدير الزوايا وضعه وسط مساحة فارغة بلون أبيض دافئ، حافظ على 90٪ نظام و10٪ ميل طفيف، وأضف عينين دائريتين صغيرتين وفماً مستقيماً فقط لإضفاء مسحة إنسانية بوجه جامد.",
+    "when": "أشياء صغيرة ذات حدود واضحة أو مناظر متماسكة: قارب صغير، خيمة، شريحة خبز محمّص، أو حقول مصطفّة.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى شكل تصويري صغير ومسطح وداكن، بوجه جامد ولمحة من الحياة.",
     "look": "تبقى صورتك، ويُضغط العنصر في شكل مسطح داكن من هندسة مستديرة الزوايا غير منتظمة، لا يبقى منه إلا ملامح أساسية قليلة: تسعون في المئة نظام وعشرة في المئة غرابة، فيه ميل خفيف ونسبة منحرفة قليلاً وحواف غير مستوية تماماً. قد تُضاف عين صغيرة جداً أو أخفّ تعبير كأنه زر يشغّل الحياة، لكنه يبقى جامد الملامح بلا تدلل. تحته طبقة باهتة منزاحة بلون بارد كالأزرق الرمادي أو البنفسجي الرمادي، تشبه لوح طباعة غير مضبوط لا ظلاً. الخلفية بيضاء دافئة والألوان شبه أحادية، بلا إضاءة ولا تدرجات ولا لمعان، ويوضع الرمز في الوسط أو جانباً أو عند الحافة أو مقصوصاً قليلاً وسط فراغ واسع، مع كلمات أو أرقام صغيرة قليلة.",
-    "traits": ["رسم تصويري ساذج جديد", "أنسنة خفيفة", "طبقة سفلية منزاحة", "فراغ واسع جداً", "رمز مسطح"],
+    "traits": ["شكل تصويري ساذج معاصر", "أنسنة خفيفة", "طبقة لون منزاحة", "مساحة فارغة شاسعة", "رمز مسطح"],
     "good": [
       "خطوط خارجية بسيطة تُختصر في شكل واحد: بطريق، صندوق بريد، شجرة مستديرة، شخص من الخلف",
       "أغراض أو حيوانات فيها فكاهة جافة: حمامة جالسة بلا اكتراث، لافتة طريق مائلة، كرسي وحيد",
